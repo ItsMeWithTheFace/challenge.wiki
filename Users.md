@@ -43,7 +43,7 @@ curl --request POST \
 **Response:**
 ```json
 {
-  "jwt": "<JSON_WEB_TOKEN>"
+  "jwt": "<INSERT_JWT>"
 }
 ```
 
