@@ -1,4 +1,3 @@
-# Users
 Before using the API you need to register and login as a user. This provides access to your personalized set of `Carts` to which you can add `Products` to and fulfill an order.
 
 ## Register
