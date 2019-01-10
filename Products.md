@@ -33,7 +33,7 @@ curl --request GET \
 
 This returns all the products in the system, regardless if they're available or not.
 
-You can filter out the unavailable ones (the products with `inventory_count` <= 0) by adding the query parameter `available=true` to the URL (i.e., `https://agile-fjord-76138.herokuapp.com/products?available=true`).
+You can filter out the unavailable ones (the products with `inventory_count` <= 0) by adding the query parameter `available=true` to the URL during this GET request (i.e., `https://agile-fjord-76138.herokuapp.com/products?available=true`).
 
 ## View specific product
 **Endpoint:** `GET /products/:id`
