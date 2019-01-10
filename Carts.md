@@ -1,4 +1,3 @@
-# Carts
 `Carts` provide `Users` with personalized ways to group items and purchase them at once. A user can have many carts but each cart belongs to one user.
 
 ## Get all your carts
