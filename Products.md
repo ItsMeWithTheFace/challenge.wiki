@@ -56,7 +56,7 @@ curl --request GET \
 }
 ```
 
-This returns a product with the `id` passed into `:id`. It returns the product regardless of whether it exists or not.
+This returns a product with the `id` passed into `:id`. It returns the product regardless of whether it is available or not.
 
 ## Add a product
 **Endpoint:** `POST /products`
